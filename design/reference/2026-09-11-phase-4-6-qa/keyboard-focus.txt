@@ -10,7 +10,7 @@ Clicking empty canvas while detail was open closed it and focused CANVAS.
 Reset closed detail and focused CANVAS.
 No tested close path left focus on BODY.
 
-ChatGPT review regression case added 2026-09-11:
+Review regression case added 2026-09-11:
 1. Open Face to face from its dock button.
 2. Click the already-selected Face to face dock button again so focus remains on the dock outside the detail dialog.
 3. Press Escape.

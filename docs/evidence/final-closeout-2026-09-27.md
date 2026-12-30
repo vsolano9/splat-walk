@@ -35,7 +35,7 @@ After cleanup, `main` is the only normal remote development branch.
 Two previously untracked historical packages were moved out of the repository rather than deleted:
 
 - old local handoffs → `Work/_local/evidence/splat-walk/archive/repo-untracked-handoffs-20260927/`;
-- 2026-09-11 chat package → `Work/_local/evidence/splat-walk/archive/2026-09-11-chatgpt-chat/`.
+- 2026-09-11 chat package → `Work/_local/evidence/splat-walk/archive/`.
 
 They remain available as local evidence without keeping the Git worktree dirty or presenting stale handoffs as current truth.
 
